@@ -8,20 +8,20 @@ Made with a strict black theme and four columns: To Do, In Progress, Review, Don
 
 ## Table of Contents
 
-- Project overview
-- Features
-- Tech stack
-- Repository structure
-- API
-- Development
-  - Prerequisites
-  - Backend (run, build)
-  - Frontend (run, build)
-- Database
-- Behavior notes
-- Troubleshooting
-- Contributing
-- Credits
+- [Project overview](#project-overview)
+- [Features](#features)
+- [Tech stack](#tech-stack)
+- [Repository structure](#repository-structure-important-files)
+- [API](#api)
+- [Development](#development)
+  - [Prerequisites](#prerequisites)
+  - [Backend (run, build)](#backend--run-development)
+  - [Frontend (run, build)](#frontend--run-development)
+- [Database](#database)
+- [Behavior notes](#behavior-notes--developer-details)
+- [Troubleshooting](#troubleshooting)
+- [Contributing](#contributing)
+- [Credits](#license)
 
 ---
 
