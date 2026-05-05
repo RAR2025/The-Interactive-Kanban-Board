@@ -1,0 +1,138 @@
+.app-shell {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.app-title {
+  color: #ffffff;
+  text-align: center;
+  margin: 0 0 20px;
+  font-size: clamp(1.6rem, 2vw, 2rem);
+  font-weight: 700;
+}
+
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.column {
+  border: 2px solid;
+  border-radius: 10px;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+}
+
+.column-over {
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+.column-header {
+  padding: 10px 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.column-content {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+}
+
+.card {
+  background-color: #111111;
+  border: 1px solid #2e2e2e;
+  border-radius: 8px;
+  color: #ffffff;
+  padding: 10px;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  cursor: grab;
+  user-select: none;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+  word-break: break-word;
+}
+
+.card-selected {
+  border-color: #ffffff;
+  box-shadow: 0 0 0 1px #ffffff;
+}
+
+.card:active {
+  cursor: grabbing;
+}
+
+.composer {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.composer-input {
+  resize: vertical;
+  min-height: 92px;
+  padding: 12px;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.composer-input:focus {
+  outline: 2px solid #ffffff;
+  outline-offset: 0;
+}
+
+.submit-button {
+  min-width: 120px;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  background-color: #000000;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0 16px;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background-color: #121212;
+}
+
+@media (max-width: 980px) {
+  .board-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 16px;
+  }
+
+  .board-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .composer {
+    grid-template-columns: 1fr;
+  }
+
+  .submit-button {
+    height: 44px;
+  }
+}
